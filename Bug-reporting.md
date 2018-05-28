@@ -24,7 +24,7 @@ You'll need to describe the problem you're seeing, as simply as possible. Even i
 - If the game crashes to the desktop instantly, you can check for an error log in [Windows' Event Viewer](#windows-event-viewer).
 
 
-# Explanations
+# How to collect information
 
 ## Trace Log
 While NMM runs it will keep a log of what's being done in the current session. If it crashes it will try to write this log to `%USERPROFILE%\Documents\Nexus Mod Manager` in the form of a text file called `TraceLog<timestamp>.txt`. This file will be very useful (often critical) to solving your problem, so make sure to grab it and attach it to your issue.
